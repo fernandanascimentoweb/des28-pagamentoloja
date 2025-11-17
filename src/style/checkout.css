@@ -1,0 +1,133 @@
+.checkout-container {
+    display: flex;
+    width: 100%;
+    padding: 40px 80px;
+    gap: 60px;
+}
+
+.steps-header {
+    margin-top: 200px;
+  display: flex;
+  gap: 80px;
+  font-weight: 600;
+  align-items: center;
+}
+
+.steps-header div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    color: #b5b5b5; /* inativo */
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    opacity: 0.6;
+}
+
+.step.active {
+    color: #2ecc71;        /* verde ativo */
+    opacity: 1;
+}
+
+.step.active .step-icon {
+    color: #2ecc71;
+}
+
+
+
+.left {
+    width: 55%;
+}
+
+.right {
+    width: 45%;
+}
+
+.form-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-wrapper input {
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.flex-row {
+    display: flex;
+    gap: 20px;
+}
+
+.double-btn {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.primary {
+    background: #22c55e;
+    color: white;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cancel {
+    color: red;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+    .checkout-container{
+        display: flex;
+        flex-direction: column;
+        width: 600px;
+        padding: 10px;        
+    }   
+    
+    .steps-header {
+        gap: 20px;
+    }
+
+    .step-icon, .step-label {
+        font-size: 12px;
+    }
+
+    /* contas */
+
+    .form-wrapper h2 {
+        font-size: 14px;
+    }
+
+    .form-wrapper label, .form-wrapper input {
+        font-size: 12px;
+    }
+
+    .cancel, .primary {
+        font-size: 11px;
+    }
+
+    /* envio */
+
+    .flex-row {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* pagamento */
+    
+}
